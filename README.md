@@ -49,48 +49,25 @@ Minha formação reúne desenvolvimento de software, inteligência artificial, d
 </div>
 
 ---
-
-<h2 align="center">✦ TECHNOLOGIES & TOOLS</h2>
+## ✦ TECHNOLOGIES & TOOLS
 
 <div align="center">
 
 **Programming Languages**
 
-![Python](https://img.shields.io/badge/Python-24113D?style=for-the-badge&logo=python&logoColor=D4AF62)
-![JavaScript](https://img.shields.io/badge/JavaScript-24113D?style=for-the-badge&logo=javascript&logoColor=D4AF62)
-![TypeScript](https://img.shields.io/badge/TypeScript-24113D?style=for-the-badge&logo=typescript&logoColor=D4AF62)
-![PHP](https://img.shields.io/badge/PHP-24113D?style=for-the-badge&logo=php&logoColor=D4AF62)
-![C](https://img.shields.io/badge/C-24113D?style=for-the-badge&logo=c&logoColor=D4AF62)
-![C++](https://img.shields.io/badge/C%2B%2B-24113D?style=for-the-badge&logo=cplusplus&logoColor=D4AF62)
-![R](https://img.shields.io/badge/R-24113D?style=for-the-badge&logo=r&logoColor=D4AF62)
+Python · JavaScript · TypeScript · PHP · C · C++ · R
 
 **Frontend & Mobile**
 
-![React](https://img.shields.io/badge/React-24113D?style=for-the-badge&logo=react&logoColor=D4AF62)
-![Vite](https://img.shields.io/badge/Vite-24113D?style=for-the-badge&logo=vite&logoColor=D4AF62)
-![React Native](https://img.shields.io/badge/React_Native-24113D?style=for-the-badge&logo=react&logoColor=D4AF62)
-![Expo](https://img.shields.io/badge/Expo-24113D?style=for-the-badge&logo=expo&logoColor=D4AF62)
-![Figma](https://img.shields.io/badge/Figma-24113D?style=for-the-badge&logo=figma&logoColor=D4AF62)
+React · Vite · React Native · Expo · Figma
 
 **Backend & Databases**
 
-![Node.js](https://img.shields.io/badge/Node.js-24113D?style=for-the-badge&logo=nodedotjs&logoColor=D4AF62)
-![FastAPI](https://img.shields.io/badge/FastAPI-24113D?style=for-the-badge&logo=fastapi&logoColor=D4AF62)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-24113D?style=for-the-badge&logo=postgresql&logoColor=D4AF62)
-![MongoDB](https://img.shields.io/badge/MongoDB-24113D?style=for-the-badge&logo=mongodb&logoColor=D4AF62)
-![MySQL](https://img.shields.io/badge/MySQL-24113D?style=for-the-badge&logo=mysql&logoColor=D4AF62)
-![Supabase](https://img.shields.io/badge/Supabase-24113D?style=for-the-badge&logo=supabase&logoColor=D4AF62)
+Node.js · FastAPI · PostgreSQL · MongoDB · MySQL · Supabase
 
 **AI, Data & Infrastructure**
 
-![Generative AI](https://img.shields.io/badge/Generative_AI-7541A5?style=for-the-badge)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-7541A5?style=for-the-badge)
-![LLMs](https://img.shields.io/badge/LLMs-7541A5?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-D4AF62?style=for-the-badge&labelColor=24113D)
-![Docker](https://img.shields.io/badge/Docker-24113D?style=for-the-badge&logo=docker&logoColor=D4AF62)
-![Azure](https://img.shields.io/badge/Azure-24113D?style=for-the-badge&logo=microsoftazure&logoColor=D4AF62)
-![Git](https://img.shields.io/badge/Git-24113D?style=for-the-badge&logo=git&logoColor=D4AF62)
-![GitHub](https://img.shields.io/badge/GitHub-24113D?style=for-the-badge&logo=github&logoColor=D4AF62)
+Generative AI · Machine Learning · LLMs · RAG · Docker · Azure · Git · GitHub
 
 LangChain · LangGraph · CrewAI · AutoGen · Google ADK · OpenAI · Anthropic · Gemini · Hugging Face · OpenRouter · Ollama · MCP · Pandas · NumPy · Matplotlib · Power BI · Excel · Terraform · Kubernetes · Grafana · Prometheus
 
