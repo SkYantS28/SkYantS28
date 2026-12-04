@@ -1,13 +1,3 @@
-# <span style="color:#D4AF62">SKY CRIZOSTI</span>
-
-### SOFTWARE · AI · DIGITAL EXPERIENCES
-
-**Olá, eu sou Sky Crizosti.**
-
-Estudante de Engenharia de Software | Software Development · Applied AI · UX/UI · Data
-
-Construindo soluções digitais que conectam tecnologia, inteligência artificial e experiência humana.
-
 ![SKY CRIZOSTI](https://capsule-render.vercel.app/api?type=waving&color=0:24113D,50:7541A5,100:D4AF62&height=200&section=header&text=SKY%20CRIZOSTI&fontSize=46&fontColor=F0DCA8&fontAlignY=38&desc=SOFTWARE%20%E2%80%A2%20AI%20%E2%80%A2%20DIGITAL%20EXPERIENCES&descSize=15&descAlignY=60&descColor=F0DCA8)
 
 <p align="center">
