@@ -11,13 +11,7 @@
 
 <p align="center">
   
-  [![Portfolio](https://img.shields.io/badge/PORTFOLIO-24113D?style=for-the-badge&logo=googlechrome&logoColor=F0DCA8)](https://skycrizosti.com.br/)
-  
-  [![GitHub](https://img.shields.io/badge/GITHUB-7541A5?style=for-the-badge&logo=github&logoColor=F0DCA8)](https://github.com/SkYantS28)
-  
-  [![LinkedIn](https://img.shields.io/badge/LINKEDIN-D4AF62?style=for-the-badge&logo=linkedin&logoColor=24113D)](https://www.linkedin.com/in/sky-crizosti-127b9a25b)
-  
-  [![Email](https://img.shields.io/badge/EMAIL-24113D?style=for-the-badge&logo=gmail&logoColor=F0DCA8)](mailto:crizostisky@gmail.com)
+  [![Portfolio](https://img.shields.io/badge/PORTFOLIO-24113D?style=for-the-badge&logo=googlechrome&logoColor=F0DCA8)](https://skycrizosti.com.br/)  [![GitHub](https://img.shields.io/badge/GITHUB-7541A5?style=for-the-badge&logo=github&logoColor=F0DCA8)](https://github.com/SkYantS28)  [![LinkedIn](https://img.shields.io/badge/LINKEDIN-D4AF62?style=for-the-badge&logo=linkedin&logoColor=24113D)](https://www.linkedin.com/in/sky-crizosti-127b9a25b)  [![Email](https://img.shields.io/badge/EMAIL-24113D?style=for-the-badge&logo=gmail&logoColor=F0DCA8)](mailto:crizostisky@gmail.com)
 </p>
 
 ---
