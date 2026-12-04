@@ -237,35 +237,15 @@ Pesquisa interdisciplinar sobre os impactos da inteligência artificial na apren
 
 ---
 
-<h2 align="center">✦ GITHUB ANALYTICS</h2>
+## ✦ GITHUB ANALYTICS
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=SkYantS28&show_icons=true&hide_border=true&rank_icon=github&bg_color=24113D&title_color=D4AF62&text_color=F0DCA8&icon_color=B88AE0"
-    alt="GitHub statistics"
-    height="180"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=SkYantS28&layout=compact&hide_border=true&langs_count=8&bg_color=24113D&title_color=D4AF62&text_color=F0DCA8&icon_color=B88AE0"
-    alt="Most used languages"
-    height="180"
-  />
+  <img src="https://github-stats-extended.vercel.app/api?username=SkYantS28&show_icons=true&hide_border=true&rank_icon=github&bg_color=24113D&title_color=D4AF62&text_color=F0DCA8&icon_color=B88AE0" width="49%" alt="GitHub statistics" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SkYantS28&layout=compact&hide_border=true&langs_count=8&bg_color=24113D&title_color=D4AF62&text_color=F0DCA8" width="49%" alt="Most used languages" />
 </p>
 
 <p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=SkYantS28&hide_border=true&background=24113D&ring=D4AF62&fire=F0DCA8&currStreakLabel=D4AF62&sideLabels=F0DCA8&dates=BBAACB&sideNums=F0DCA8&currStreakNum=F0DCA8"
-    alt="GitHub contribution streak"
-    height="180"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=SkYantS28&bg_color=24113D&color=F0DCA8&line=D4AF62&point=F0DCA8&area=true&hide_border=true&custom_title=CONTRIBUTION%20ACTIVITY"
-    alt="GitHub contribution activity graph"
-    width="95%"
-  />
+  <img src="https://streak-stats.demolab.com?user=SkYantS28&hide_border=true&background=24113D&ring=D4AF62&fire=F0DCA8&currStreakLabel=D4AF62&sideLabels=F0DCA8&dates=BBAACB&sideNums=F0DCA8&currStreakNum=F0DCA8" width="75%" alt="GitHub contribution streak" />
 </p>
 
 ---
